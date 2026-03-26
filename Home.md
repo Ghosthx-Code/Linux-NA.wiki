@@ -1,49 +1,78 @@
-# <p align="center">🐧 Linux-NA Dashboard</p>
-<p align="center"><i>A curated collection of aesthetic Ubuntu configurations and automated deployment scripts.</i></p>
+# 🐧 Linux-NA Dashboard  
+### *A curated collection of aesthetic Ubuntu configurations & automated deployment scripts*
 
 <p align="center">
-  <img src="https://img.shields.io" />
-  <img src="https://img.shields.io" />
-  <img src="https://img.shields.io" />
+  <img src="https://img.shields.io/badge/OS-Ubuntu-orange?style=for-the-badge&logo=ubuntu" />
+  <img src="https://img.shields.io/badge/Shell-ZSH-blue?style=for-the-badge&logo=gnu-bash" />
+  <img src="https://img.shields.io/badge/Editor-NeoVim-green?style=for-the-badge&logo=neovim" />
 </p>
 
 ---
 
-### 🛠️ Configuration Suite
-*Everything you need to customize your desktop environment.*
+## 🛠️ Configuration Suite  
+*Everything you need to customize your Linux desktop environment.*
 
-
-| Component | Functionality | Source Code |
-| :--- | :--- | :--- |
-| **Waybar** | Minimalist status bar for Wayland | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar) |
-| **Rofi** | Modern App launcher & Switcher | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi) |
-| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/zshrc) |
-| **NeoVim** | Hyper-fast Lua-based IDE config | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim) |
-
----
-
-### 🎨 Aesthetics & Personalization
-*Visual elements to elevate your Linux experience.*
-
-*   **System Themes:** [🎨 Custom GTK & Icon Themes](https://github.com/Ghosthx-Code/Linux-NA/tree/Themes)
-*   **Wallpaper Gallery:** [🖼️ High-Res Wallpapers](https://github.com/Ghosthx-Code/Linux-NA/tree/Wallpapers)
+| Component | Description | Link |
+|----------|------------|------|
+| ⚙️ **Waybar** | Minimal & elegant status bar for Wayland | [View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar) |
+| 🚀 **Rofi** | Fast app launcher & window switcher | [View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi) |
+| 💻 **ZSH** | Custom aliases, plugins & prompt setup | [View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/zshrc) |
+| 🧠 **NeoVim** | Lightning-fast Lua-powered IDE config | [View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim) |
 
 ---
 
-### 🚀 Deployment
-Ready to transform your system? Follow the automated setup guide.
+## 🎨 Aesthetics & Personalization  
+*Make your system look as good as it performs.*
 
-> [!IMPORTANT]
-> Running the setup script will modify your `~/.config` files. It is **highly recommended** to backup your data before proceeding.
+- 🎨 **Themes & Icons**  
+  → [Browse GTK & Icon Themes](https://github.com/Ghosthx-Code/Linux-NA/tree/Themes)
 
-*   **Main Setup Script:** [⚡ INSTALLATION GUIDE](https://github.com/Ghosthx-Code/Linux-NA/tree/Setup)
-*   **Source Repository:** [🏠 MAIN BRANCH](https://github.com/Ghosthx-Code/Linux-NA/tree/main)
+- 🖼️ **Wallpaper Collection**  
+  → [Explore Wallpapers](https://github.com/Ghosthx-Code/Linux-NA/tree/Wallpapers)
 
 ---
 
-### ❓ Need Assistance?
-If you run into issues or have questions about the configs:
-*   **Documentation:** Check the [README](https://github.com/Linux-NA/blob/main/README.md)
-*   **Issue Tracker:** [Open a Ticket](https://github.com)
+## 🚀 Deployment  
 
-*  **Learn:** [Learn](https://github.com/Ghosthx-Code/Linux-NA/blob/main/HOW_TO_CUSTIOM.md)
+Ready to transform your system in minutes?
+
+> ⚠️ **Warning**  
+> This setup will modify your `~/.config` directory.  
+> **Always back up your files before running the script.**
+
+- ⚡ **Installation Guide**  
+  → [Run Setup Script](https://github.com/Ghosthx-Code/Linux-NA/tree/Setup)
+
+- 🏠 **Main Repository**  
+  → [Browse Source](https://github.com/Ghosthx-Code/Linux-NA/tree/main)
+
+---
+
+## 📚 Documentation & Support  
+
+Need help or want to learn more?
+
+- 📖 **Documentation**  
+  → [README](https://github.com/Linux-NA/blob/main/README.md)
+
+- 🐞 **Issue Tracker**  
+  → [Open an Issue](https://github.com)
+
+- 🎓 **Learn & Customize**  
+  → [Customization Guide](https://github.com/Ghosthx-Code/Linux-NA/blob/main/HOW_TO_CUSTIOM.md)
+
+---
+
+## ⭐ Features
+
+- Clean & minimal UI configs  
+- Fully modular setup  
+- Fast and lightweight tools  
+- Easy one-command deployment  
+- Beginner-friendly structure  
+
+---
+
+## 💡 Tip
+
+If you like this project, consider ⭐ starring the repo — it helps others discover it!
