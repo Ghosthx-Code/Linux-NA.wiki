@@ -45,3 +45,5 @@ Ready to transform your system? Follow the automated setup guide.
 If you run into issues or have questions about the configs:
 *   **Documentation:** Check the [README](https://github.com/Linux-NA/blob/main/README.md)
 *   **Issue Tracker:** [Open a Ticket](https://github.com)
+
+*  **Learn:** [Learn](https://github.com/Ghosthx-Code/Linux-NA/blob/main/HOW_TO_CUSTIOM.md)
