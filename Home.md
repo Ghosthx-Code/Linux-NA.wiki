@@ -30,6 +30,7 @@ Ready to deploy? Use the links below to start the automation.
 
 *   **Main Setup Script:** [⚡ START HERE](https://github.com/Linux-NA/tree/Setup)
 *   **Main Repository:** [🏠 Home Base](https://github.com/Linux-NA/tree/main)
+#   ##HElP [HELP](https://github.com/Ghosthx-Code/Linux-NA/blob/main/README.md)
 
 ---
 *Created by [Ghosthx-Code](https://github.com)*
