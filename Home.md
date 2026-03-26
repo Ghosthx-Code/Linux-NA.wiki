@@ -1,15 +1,35 @@
-Welcome to the Linux-NA wiki!
+# 🐧 Welcome to the Linux-NA Wiki!
+Your ultimate resource for custom Ubuntu configs, aesthetic themes, and automated setup scripts.
 
-Configs:
-    [Waybar](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar)
-    [Rofi](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi)
-    [zsh](https://github.com/Ghosthx-Code/Linux-NA/tree/zshrc)
-    [NeoVim](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim)
+---
 
-Themes:
-    [Themes](https://github.com/Ghosthx-Code/Linux-NA/tree/Themes)
-    [WallPapers](https://github.com/Ghosthx-Code/Linux-NA/tree/Wallpapers)
+### 🛠️ Configuration Suite
 
-Setup:
-    [MAIN](https://github.com/Ghosthx-Code/Linux-NA/tree/Setup)
-    [MAIN start](https://github.com/Ghosthx-Code/Linux-NA/tree/main)
+| Component | Description | Link |
+| :--- | :--- | :--- |
+| **Waybar** | Status bar for Wayland/Hyprland | [📁 View Config](https://github.com/Linux-NA/tree/WayBar) |
+| **Rofi** | App launcher & window switcher | [📁 View Config](https://github.com/Linux-NA/tree/Rofi) |
+| **ZSH** | Shell aliases & prompt settings | [📁 View Config](https://github.com/Linux-NA/tree/zshrc) |
+| **NeoVim** | IDE-like text editor setup | [📁 View Config](https://github.com/Linux-NA/tree/NeoVim) |
+
+---
+
+### 🎨 Aesthetics & Personalization
+Explore the visual elements that make this setup unique.
+
+*   **System Themes:** [🎨 View Themes Repo](https://github.com/Linux-NA/tree/Themes)
+*   **Wallpaper Gallery:** [🖼️ View Wallpapers](https://github.com/Linux-NA/tree/Wallpapers)
+
+---
+
+### 🚀 Getting Started
+Ready to deploy? Use the links below to start the automation.
+
+> [!IMPORTANT]
+> Make sure to back up your existing `~/.config` folder before running the main setup.
+
+*   **Main Setup Script:** [⚡ START HERE](https://github.com/Linux-NA/tree/Setup)
+*   **Main Repository:** [🏠 Home Base](https://github.com/Linux-NA/tree/main)
+
+---
+*Created by [Ghosthx-Code](https://github.com)*
