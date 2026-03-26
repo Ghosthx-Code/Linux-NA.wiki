@@ -1,36 +1,51 @@
-# 🐧 Welcome to the Linux-NA Wiki!
-Your ultimate resource for custom Ubuntu configs, aesthetic themes, and automated setup scripts.
+# <p align="center">🐧 Linux-NA Dashboard</p>
+<p align="center"><i>A curated collection of aesthetic Ubuntu configurations and automated deployment scripts.</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io" />
+  <img src="https://img.shields.io" />
+  <img src="https://img.shields.io" />
+</p>
 
 ---
 
 ### 🛠️ Configuration Suite
+*Everything you need to customize your desktop environment.*
 
-| Component | Description | Link |
+
+| Component | Functionality | Source Code |
 | :--- | :--- | :--- |
-| **Waybar** | Status bar for Wayland/Hyprland | [📁 View Config](https://github.com/Linux-NA/tree/WayBar) |
-| **Rofi** | App launcher & window switcher | [📁 View Config](https://github.com/Linux-NA/tree/Rofi) |
-| **ZSH** | Shell aliases & prompt settings | [📁 View Config](https://github.com/Linux-NA/tree/zshrc) |
-| **NeoVim** | IDE-like text editor setup | [📁 View Config](https://github.com/Linux-NA/tree/NeoVim) |
+| **Waybar** | Minimalist status bar for Wayland | [📁 View Config](https://github.com) |
+| **Rofi** | Modern App launcher & Switcher | [📁 View Config](https://github.com) |
+| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](https://github.com) |
+| **NeoVim** | Hyper-fast Lua-based IDE config | [📁 View Config](https://github.com) |
 
 ---
 
 ### 🎨 Aesthetics & Personalization
-Explore the visual elements that make this setup unique.
+*Visual elements to elevate your Linux experience.*
 
-*   **System Themes:** [🎨 View Themes Repo](https://github.com/Linux-NA/tree/Themes)
-*   **Wallpaper Gallery:** [🖼️ View Wallpapers](https://github.com/Linux-NA/tree/Wallpapers)
+*   **System Themes:** [🎨 Custom GTK & Icon Themes](https://github.com)
+*   **Wallpaper Gallery:** [🖼️ High-Res Wallpapers](https://github.com)
 
 ---
 
-### 🚀 Getting Started
-Ready to deploy? Use the links below to start the automation.
+### 🚀 Deployment
+Ready to transform your system? Follow the automated setup guide.
 
 > [!IMPORTANT]
-> Make sure to back up your existing `~/.config` folder before running the main setup.
+> Running the setup script will modify your `~/.config` files. It is **highly recommended** to backup your data before proceeding.
 
-*   **Main Setup Script:** [⚡ START HERE](https://github.com/Linux-NA/tree/Setup)
-*   **Main Repository:** [🏠 Home Base](https://github.com/Linux-NA/tree/main)
-#   ##HElP [HELP](https://github.com/Ghosthx-Code/Linux-NA/blob/main/README.md)
+*   **Main Setup Script:** [⚡ INSTALLATION GUIDE](https://github.com)
+*   **Source Repository:** [🏠 MAIN BRANCH](https://github.com)
 
 ---
-*Created by [Ghosthx-Code](https://github.com)*
+
+### ❓ Need Assistance?
+If you run into issues or have questions about the configs:
+*   **Documentation:** Check the [README](https://github.com/Linux-NA/blob/main/README.md)
+*   **Issue Tracker:** [Open a Ticket](https://github.com)
+
+<p align="center">
+  <sub>Built with ❤️ by <a href="https://github.com">Ghosthx-Code</a></sub>
+</p>
