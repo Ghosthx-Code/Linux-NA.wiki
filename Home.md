@@ -1,4 +1,5 @@
 Welcome to the Linux-NA wiki!
+
 Configs:
     [Waybar](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar)
     [Rofi](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi)
