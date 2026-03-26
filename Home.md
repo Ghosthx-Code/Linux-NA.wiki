@@ -15,18 +15,18 @@
 
 | Component | Functionality | Source Code |
 | :--- | :--- | :--- |
-| **Waybar** | Minimalist status bar for Wayland | [📁 View Config](https://github.com) |
-| **Rofi** | Modern App launcher & Switcher | [📁 View Config](https://github.com) |
-| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](https://github.com) |
-| **NeoVim** | Hyper-fast Lua-based IDE config | [📁 View Config](https://github.com) |
+| **Waybar** | Minimalist status bar for Wayland | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar) |
+| **Rofi** | Modern App launcher & Switcher | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi) |
+| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](hhttps://github.com/Ghosthx-Code/Linux-NA/tree/zshrc) |
+| **NeoVim** | Hyper-fast Lua-based IDE config | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim) |
 
 ---
 
 ### 🎨 Aesthetics & Personalization
 *Visual elements to elevate your Linux experience.*
 
-*   **System Themes:** [🎨 Custom GTK & Icon Themes](https://github.com)
-*   **Wallpaper Gallery:** [🖼️ High-Res Wallpapers](https://github.com)
+*   **System Themes:** [🎨 Custom GTK & Icon Themes](https://github.com/Ghosthx-Code/Linux-NA/tree/Themes)
+*   **Wallpaper Gallery:** [🖼️ High-Res Wallpapers](https://github.com/Ghosthx-Code/Linux-NA/tree/Wallpapers)
 
 ---
 
@@ -36,8 +36,8 @@ Ready to transform your system? Follow the automated setup guide.
 > [!IMPORTANT]
 > Running the setup script will modify your `~/.config` files. It is **highly recommended** to backup your data before proceeding.
 
-*   **Main Setup Script:** [⚡ INSTALLATION GUIDE](https://github.com)
-*   **Source Repository:** [🏠 MAIN BRANCH](https://github.com)
+*   **Main Setup Script:** [⚡ INSTALLATION GUIDE](https://github.com/Ghosthx-Code/Linux-NA/tree/Setup)
+*   **Source Repository:** [🏠 MAIN BRANCH](https://github.com/Ghosthx-Code/Linux-NA/tree/main)
 
 ---
 
