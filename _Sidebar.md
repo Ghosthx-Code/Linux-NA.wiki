@@ -12,4 +12,4 @@
 * [Main Repository|Home](https://github.com/Ghosthx-Code/Linux-NA)
 
 ---
-[[Help & FAQ|README]]
+[Help & FAQ](https://github.com/Ghosthx-Code/Linux-NA/blob/main/README.md)
