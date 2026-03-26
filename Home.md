@@ -17,7 +17,7 @@
 | :--- | :--- | :--- |
 | **Waybar** | Minimalist status bar for Wayland | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar) |
 | **Rofi** | Modern App launcher & Switcher | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi) |
-| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](hhttps://github.com/Ghosthx-Code/Linux-NA/tree/zshrc) |
+| **ZSH** | Powerlevel aliases & prompt setup | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/zshrc) |
 | **NeoVim** | Hyper-fast Lua-based IDE config | [📁 View Config](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim) |
 
 ---
