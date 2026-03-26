@@ -1,16 +1,15 @@
 ### 🛠️ Configs
-* [[Waybar]]
-* [[Rofi]]
-* [[ZSH|zshrc]]
-* [[NeoVim]]
+* [WayBar](https://github.com/Ghosthx-Code/Linux-NA/tree/WayBar)
+* [Rofi](https://github.com/Ghosthx-Code/Linux-NA/tree/Rofi)
+* [NeoVim](https://github.com/Ghosthx-Code/Linux-NA/tree/NeoVim)
 
 ### 🎨 Themes
-* [[Themes]]
-* [[Wallpapers]]
+* [Themes](https://github.com/Ghosthx-Code/Linux-NA/tree/Themes)
+* [Wallpapers](https://github.com/Ghosthx-Code/Linux-NA/tree/Wallpapers)
 
 ### 🚀 Setup
-* [[Setup Guide|Setup]]
-* [[Main Repository|Home]]
+* [Setup Guide|Setup](https://github.com/Ghosthx-Code/Linux-NA/tree/Setup)
+* [Main Repository|Home](https://github.com/Ghosthx-Code/Linux-NA)
 
 ---
 [[Help & FAQ|README]]
