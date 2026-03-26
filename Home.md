@@ -3,11 +3,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/OS-Ubuntu-orange?style=for-the-badge&logo=ubuntu" />
-  <img src="https://img.shields.io/badge/Shell-ZSH-blue?style=for-the-badge&logo=gnu-bash" />
+  <img src="https://img.shields.io/badge/Shell-ZSH-blue?style=for-the-badge&logo=zsh" />
   <img src="https://img.shields.io/badge/Editor-NeoVim-green?style=for-the-badge&logo=neovim" />
-  <img src="https://img.shields.io/badge/OS-Ubuntu-orange?style=for-the-badge&logo=rofi" />
-  <img src="https://img.shields.io/badge/Shell-ZSH-blue?style=for-the-badge&logo=gnu-waybar" />
-  <img src="https://img.shields.io/badge/Editor-NeoVim-green?style=for-the-badge&logo=zsh" />
+  <img src="https://img.shields.io/badge/Launcher-Rofi-purple?style=for-the-badge&logo=rofi" />
+  <img src="https://img.shields.io/badge/Bar-Waybar-black?style=for-the-badge&logo=wayland" />
 </p>
 
 ---
